@@ -5,10 +5,11 @@ Welcome to the wp-menu wiki!
 **Here are the options**
 * Just images/icons with title text on them that link to the respective applications.
 ![hyracbox wp template 1](https://github.com/HyracTech/wp-menu/blob/master/images/hyracbox-template1.png)
+
 * The images/icons can also open a word-press page with more details on the application before launching the main application.
 
 * Have images/icons with the title & description beneath them that when clicked open directly to the respective application.
-
+![hyracbox wp template 2](https://github.com/HyracTech/wp-menu/blob/master/images/hyracbox-template2.png)
 **Factors to consider when making the decision**
 There is going to be only a limited number of applications that will go in one Hyrac Box due to the storage space for the raspberry pis
 So we can have a landing page for the raspberry pis/ smaller server versions. Thats the one we wanna work on right now.
