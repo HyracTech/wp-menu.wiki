@@ -4,7 +4,7 @@ Welcome to the wp-menu wiki!
 
 **Here are the options**
 * Just images/icons with title text on them that link to the respective applications.
-
+![hyracbox wp template 1](https://github.com/HyracTech/wp-menu/blob/master/images/hyracbox-template1.png)
 * The images/icons can also open a word-press page with more details on the application before launching the main application.
 
 * Have images/icons with the title & description beneath them that when clicked open directly to the respective application.
