@@ -115,6 +115,71 @@ Calibre Web is a web app providing a clean interface for browsing, reading and d
 ## Open Street Maps
 (OSM) is much like Google Maps, but more democratic and without advertising — anybody can change it, much like Wikipedia only for maps. Internet-in-a-Box enables OSM to be viewable, zoomable and searchable while offline.
 
+##African Storybook Project
+These enjoyable, illustrated stories will assist young children as they learn to read. Gathered from African communities, they include characters and topics more familiar and relevant to children there.
+
+[link to Rachel site](http://oer2go.org/mods/en-afristory/index.html)
+
+##Algebra2Go
+Pre-Algebra class notes, video worksheets, video lectures, practice problems, and practice quizzes
+
+[link to Rachel site](http://oer2go.org/mods/en-algebra2go/prealgebra/index.html)
+
+##Understanding Algebra
+A complete, concise, and illustrated textbook introducing algebra that can be viewed here or printed out.
+
+[site](http://oer2go.org/mods/en-understanding_algebra/index.html)
+
+##Book Dash
+African storybooks for children, available for anyone to freely print, translate and distribute. BookDash believes that every child should own a hundred books by the age of five.
+
+[link to Rachel site](http://oer2go.org/mods/en-bookdash/index.html)
+
+##Blockly Games
+Games for tomorrow's programmers! Google's Blockly Games is a series of educational games that teach programming.
+
+[link to Rachel site](http://oer2go.org/mods/en-blockly-games/blockly-games/en/index.html)
+
+##Boundless Textbooks
+An amazing collection of searchable textbooks on a variety of advanced subjects, including extensive linked definitions of terms.
+
+[site](http://oer2go.org/mods/en-boundless-static/www.boundless.com/subjects/index.html)
+
+##College Credit Courses
+This is a collection of courses that can help you earn college credits in a variety of topics. The courses are gathered from a variety of Open Educational Resources, and reorganized by World Possible, the team that maintains RACHEL.
+
+[site](http://oer2go.org/mods/en-rachelcourses/index.html)
+
+##E-Paath
+E-Paath is a collection of digital learning materials, designed and developed by Open Learning Exchange (OLE) Nepal with government of Nepal's Department of Education. E-Paath has over 600 interactive learning modules (for grades 2 to 8) based on the national curriculum, which were conceptualized, designed and developed in Nepal. In addition, each lesson and activity has been tested and approved by the Curriculum Development Center (CDC) of Nepal.
+
+[site](http://oer2go.org/mods/en-ole_nepal/index.html)
+
+##English Children's Storybooks
+A collection of storybooks in English from several sources. Enjoy!
+
+[site](http://oer2go.org/mods/en-storybooks/index.html)
+
+##MedlinePlus Medical Encyclopedia
+
+More than 4,000 cross-referenced medical articles from the U.S. National Library of Medicine and the National Institutes of Health. Includes comprehensive illustrations and photographs.
+
+[site](http://oer2go.org/mods/en-medline_plus/index.html)
+
+##Saylor Academy Textbooks
+Over 100 Free Textbooks covering a wide range of topics that can help with earning college credits.
+
+[site](http://oer2go.org/mods/en-saylor/content/www.saylor.org/books.html)
+
+##Women In African History
+A collection of comics, biographies, and audiobooks on prominent women from African history.
+
+[site](http://oer2go.org/mods/en-women-in-african-history/index.htm)
+
+##Career Girls
+Enormous collection of videos of women speaking about their work in a wide variety of fields.
+
+[site](http://oer2go.org/mods/en-careergirls/www.careergirls.org/index.html)
 
 Note:
 The server is fully customizable and we can work with partner organizations to incorporate whatever content they would like displayed/rendered by the server.
