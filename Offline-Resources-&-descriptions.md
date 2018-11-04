@@ -15,9 +15,10 @@ The Hyrac Box is loaded with content such as digital literacy and life skills gu
 All this content is accessed completely offline and Internet access is required only if you want to add more content to your device or backup the information you have to the internet.
 
 ***How does it work***
+
 ***the main features unique to the box**
--backing up info to amazon s3 or dropbox when connected to the internet
--running custom wordpress applications
+* backing up info to amazon s3 or dropbox when connected to the internet
+* running custom wordpress applications
  
 # Resources in the device
 
@@ -120,9 +121,17 @@ If you have suggestions for new content or have questions about specific content
 
 
 ***
+### TODOS
+Finish up the wordpress templates for the various menu items we have i.e images, descriptions and saving them
 
-HyracBox Dev X
-Git server
-stackoverflow
-stackexchange -tech based websites
-MIT courseware
+Make sure the images are renamed properly
+
+Write up the  FAQ 
+http://schoolserver.org/  and go to the faq section and add to what we have
+
+
+### HyracBox Dev X
+* Git server
+* stackoverflow
+* stackexchange -tech based websites
+* MIT courseware
