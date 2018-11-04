@@ -99,11 +99,12 @@ QA for enthusiastic programmers
 
 ## Stack Exchange
 Stack Exchange is a collection  of question-and-answer websites on varied topics and fields, each site covering a specific topic. The fields covered are; 
-* Technology 
-* Culture / Recreation
-* Life / Arts, Science 
-* Professional
-* Business.
+* [Technology](https://stackexchange.com/sites?view=list#technology-traffic)
+* [Culture / Recreation](https://stackexchange.com/sites?view=list#culturerecreation-traffic)
+* [Life / Arts](https://stackexchange.com/sites?view=list#lifearts-traffic)
+* [Science](https://stackexchange.com/sites?view=list#science-traffic) 
+* [Professional](https://stackexchange.com/sites?view=list#professional-traffic)
+* [Business](https://stackexchange.com/sites?view=list#business-traffic).
 
 Kiwix, an organization passionate about offline Tech, has made several offline copies of the various stack-exchange websites which you can access using the Hyrac Box.
 
