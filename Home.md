@@ -44,4 +44,12 @@ So i need help of Helena and steve to get nice images and descriptions that will
 Steve can do his thing with publisher with explainer arrows e.t.c very well.
 
 
+ Elementor Resources
+ Elementor
+ https://elementor-den.com/demo/free/insurance-elementor-template/
  
+ Download/Import My Elementor Templates Even Faster
+https://www.youtube.com/watch?v=_egtwXVXPOQ
+
+30+ Elementor Themes and Templates for 2018
+https://www.codeinwp.com/blog/elementor-themes-templates/
